@@ -1,6 +1,6 @@
 [HOME](https://github.com/SergioRibera/vim-files/wiki)<br/>
 [VARIABLES](https://github.com/SergioRibera/vim-files/wiki/Variables)<br/>
 [FUNCTIONS](https://github.com/SergioRibera/vim-files/wiki/Functions)<br/>
-[EXAMPLES](https://github.com/SergioRibera/vim-files/wiki/Examples)<br/>
+[EXAMPLES](https://github.com/SergioRibera/vim-files/wiki/Examples)
 > [CONFIG](https://github.com/SergioRibera/vim-files/wiki/Config)<br/>
 > [THEMPLATES](https://github.com/SergioRibera/vim-files/wiki/Themplates)<br/>
