@@ -8,6 +8,7 @@ Indicates the main path to search for folder structure templates. You can define
 ``` Vim
 let g:vimFilesThemplatesRootPathDir = '~/.config/nvim/themplates/dirs'
 ```
+**Note: if these directories do not exist, they will be automatically created recursively**
 ## Dictionary of Themplates
 This variable is where the directory structure templates are searched, the element on the left of the: is the name with which it will be searched later, and the value on the right is the path within `g:vimFilesThemplatesRootPathDir`
 ``` Vim
