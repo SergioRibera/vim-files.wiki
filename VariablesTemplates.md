@@ -1,4 +1,4 @@
-# Variables Themplates
+# Variables Templates
 At the moment there is only this
 ### #FILENAME#
 This variable is replaced from the template text in the created file text with the exact name of the created file
