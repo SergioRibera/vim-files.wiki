@@ -12,3 +12,7 @@ public class #FILENAME# {
     }
 }
 ```
+### #FILENAME#UPPER#
+This variable replaces the text of the template in the text of the created file with the name of the created file converted to uppercase.
+### #FILENAME#LOWER#
+This variable replaces the template text in the text of the created file with the name of the created file converted to lowercase
