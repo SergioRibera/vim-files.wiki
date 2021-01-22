@@ -1,4 +1,4 @@
-# Example Themplates
+# Example Templates
 ### Directory structure
 ![](https://raw.githubusercontent.com/SergioRibera/vim-files/main/doc/ex_dirs.png)
 ### File Themplate
